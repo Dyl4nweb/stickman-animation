@@ -4,6 +4,7 @@ import {makeStyxEffects} from '/styx/effects.mjs';
 import {makeEpisodePost} from '/post.js';
 import {addStyxLighting} from '/styx/lighting.mjs';
 import {createSkyDome,createSwayingTree} from '/styx/environment.mjs';
+import {putProp,createPbrTextures,createCameraDirector} from '/styx/cinematic.mjs';
 
 const query=new URLSearchParams(location.search);
 const width=Number(query.get('w'))||540, height=Number(query.get('h'))||960;
@@ -36,12 +37,14 @@ if(opening?.path?.toLowerCase().endsWith('.glb')){
   for(const clip of animations)mixer.clipAction(clip).play();
   animateSet=seconds=>mixer.setTime(seconds);
 }else{
-  const floor=new THREE.Mesh(new THREE.PlaneGeometry(45,45),new THREE.MeshLambertMaterial({color:'#c2a57d'}));
+  const pbr=createPbrTextures();
+  const floor=new THREE.Mesh(new THREE.PlaneGeometry(45,45),new THREE.MeshStandardMaterial({map:pbr.concrete,roughness:.88}));
   floor.rotation.x=-Math.PI/2;
   floor.receiveShadow=true;
   scene.add(floor);
   const sky=createSkyDome(scene,{radius:55,cloudCount:5,birdCount:2});
   const trees=[createSwayingTree(scene,-1.5,-3.1),createSwayingTree(scene,2.2,-4.4,{seed:6})];
+  await putProp(scene,'kenney','pottedPlant',1.45,-1.2,0,{scale:1.25});
   animateSet=seconds=>{
     sky.update(seconds);
     for(const tree of trees)tree.update(seconds);
@@ -63,6 +66,8 @@ witness.state.staging=staging;
 witness.state.gaze=[.61,.7,-.2];
 const effects=makeStyxEffects(scene);
 const post=makeEpisodePost(renderer,scene,camera);
+const cam=createCameraDirector(camera,post);
+cam.setDOF({enabled:true,focus:5.6,aperture:.01});
 
 function drawCaption(ctx,text,mode='normal'){
   if(!text)return;
@@ -107,9 +112,8 @@ function drawCaption(ctx,text,mode='normal'){
 window.DUR=plan.duration;
 window.frame=seconds=>{
   const frame=Math.round(seconds*plan.fps);
-  const angle=.04+seconds*.12;
-  camera.position.set(Math.sin(angle)*5.75,1.75,Math.cos(angle)*5.75);
-  camera.lookAt(.22,.71,0);
+  const u=Math.min(1,seconds/Math.max(.1,plan.duration));
+  cam.heroPushIn([-.25,1.65,6.0],[.15,1.72,5.3],[.15,.95,0],u,{fov:38,handheldT:seconds});
   animateSet(seconds);
   engineer.state.act=frame<20?'present':'cheer';
   engineer.state.hands={right:frame<20?'point':'open'};

@@ -1,0 +1,108 @@
+{
+  "title": "NAHULOG ANG LAPTOP NI KOKO PERO NAKA-AIRPLANE MODE?! — Tech with Koko 3D Short",
+  "duration": 30,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "sunny-school-eskinita" },
+      { "id": "school-computer-lab" },
+      { "id": "sunny-school-eskinita-finale" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "orlan" },
+      { "id": "marco" },
+      { "id": "joy" }
+    ],
+    "props": [
+      { "id": "eskinita-school-gate" },
+      { "id": "beveled-laptop-drop" },
+      { "id": "airplane-mode-lab-display" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-school-eskinita-drop",
+      "start": 0,
+      "end": 270,
+      "shot": "shot-1-school-eskinita-drop",
+      "purpose": "School eskinita: Koko walks to school holding his laptop, trips and drops it in front of Mang Orlan, Marco, and Ate Joy—joking it's on Airplane Mode"
+    },
+    {
+      "id": "scene-2-airplane-mode-lab",
+      "start": 270,
+      "end": 655,
+      "shot": "shot-2-airplane-mode-lab",
+      "purpose": "Koko's bedroom: Koko explains what Airplane Mode actually does (cuts Wi-Fi, Bluetooth, radio signals—not gravity!)"
+    },
+    {
+      "id": "scene-3-eskinita-ssd-finale",
+      "start": 655,
+      "end": 900,
+      "shot": "shot-3-eskinita-ssd-finale",
+      "purpose": "Campus eskinita finale: Mang Orlan laughs that Marco's shockproof case saved his phone, everyone cheers for Subscribe CTA"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-school-eskinita-drop",
+      "start": 0,
+      "end": 270,
+      "environment": "sunny-school-eskinita",
+      "characters": ["koko", "orlan", "marco", "joy"],
+      "props": ["eskinita-school-gate", "beveled-laptop-drop"]
+    },
+    {
+      "id": "shot-2-airplane-mode-lab",
+      "start": 270,
+      "end": 655,
+      "environment": "school-computer-lab",
+      "characters": ["koko"],
+      "props": ["airplane-mode-lab-display"]
+    },
+    {
+      "id": "shot-3-eskinita-ssd-finale",
+      "start": 655,
+      "end": 900,
+      "environment": "sunny-school-eskinita-finale",
+      "characters": ["koko", "orlan", "marco", "joy"],
+      "props": ["eskinita-school-gate"]
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 270, "actor": "koko", "act": "point", "expr": "surprised" },
+      { "id": "a-2", "start": 270, "end": 655, "actor": "koko", "act": "present", "expr": "happy" },
+      { "id": "a-3", "start": 655, "end": 900, "actor": "koko", "act": "cheer", "expr": "happy" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 270, "move": "heroPushIn" },
+      { "id": "c-2", "start": 270, "end": 655, "move": "dollyZoom-vertigo" },
+      { "id": "c-3", "start": 655, "end": 900, "move": "orbit-snapZoom" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 270, "cue": "eskinita-walk-laptop-drop" },
+      { "id": "s-2", "start": 270, "end": 655, "cue": "lab-airplane-mode-explainer" },
+      { "id": "s-3", "start": 655, "end": 900, "cue": "eskinita-laugh-subscribe-click" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 98, "text": "Nagba-bike si Marco papasok sa campus nang biglang—" },
+      { "id": "cap-2", "start": 99, "end": 183, "text": "AY!! Nahulog yung phone niya sa eskinita!!" },
+      { "id": "cap-3", "start": 184, "end": 269, "text": "Marco: 'Okay lang 'yan Koko—naka-Airplane Mode naman eh?!'" },
+      { "id": "cap-4", "start": 270, "end": 482, "text": "Joke lang! Hindi lumilipad ang phone sa Airplane Mode—pinapatay lang nito ang Wi-Fi at Bluetooth!" },
+      { "id": "cap-5", "start": 483, "end": 654, "text": "Tulong ito para makatipid ng battery at iwas signal interference—pero walang anti-gravity!" },
+      { "id": "cap-6", "start": 655, "end": 759, "text": "Mang Orlan: 'Buti na lang may shockproof case ang phone mo Marco, hindi nabasag!'" },
+      { "id": "cap-7", "start": 760, "end": 849, "text": "Ingat sa pagba-bike at paghawak ng phone sa eskinita!" },
+      { "id": "cap-8", "start": 850, "end": 900, "text": "Hit the subscribe button!" }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "lead": {
+    "id": "koko",
+    "base": "youngman",
+    "look": {
+      "hair": "#1b191e",
+      "hairStyle": "curly",
+      "glasses": true,
+      "hat": null,
+      "mustache": false,
+      "outfit": "vest",
+      "main": "#7a828e",
+      "second": "#7a828e",
+      "accent": "#222730",
+      "pants": "#1b1f26",
+      "shoe": "#181a20"
+    }
+  },
+  "orlan": {
+    "id": "orlan",
+    "base": "oldman",
+    "look": {
+      "hair": "#d1d5db",
+      "hairStyle": "part",
+      "glasses": false,
+      "hat": "cap",
+      "hatCol": "#57534e",
+      "mustache": true,
+      "outfit": "vest",
+      "main": "#92400e",
+      "second": "#fef3c7",
+      "accent": "#2f6f73",
+      "pants": "#3f3f46",
+      "shoe": "#1c1917"
+    }
+  },
+  "marco": {
+    "id": "marco",
+    "base": "youngman",
+    "look": {
+      "hair": "#1f242d",
+      "hairStyle": "short",
+      "glasses": false,
+      "hat": null,
+      "mustache": false,
+      "outfit": "vest",
+      "main": "#2563eb",
+      "second": "#1d4ed8",
+      "accent": "#1e293b",
+      "pants": "#1e293b",
+      "shoe": "#181a20"
+    }
+  },
+  "joy": {
+    "id": "joy",
+    "base": "youngwoman",
+    "look": {
+      "hair": "#231a16",
+      "hairStyle": "wave",
+      "glasses": false,
+      "hat": null,
+      "mustache": false,
+      "outfit": "dress",
+      "main": "#2f8580",
+      "second": "#f4ead6",
+      "accent": "#1e4e52",
+      "dots": "#b8e3dd",
+      "shoe": "#2a1d1a"
+    }
+  }
+}

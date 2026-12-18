@@ -229,6 +229,7 @@ export function createSkyDome(scene, { radius = 115, cloudCount = 12, birdCount 
     }
   }
 
+  update(0, true);
   return { root, setColors, update };
 }
 

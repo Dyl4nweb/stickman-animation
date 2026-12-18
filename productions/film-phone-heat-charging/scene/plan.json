@@ -1,0 +1,105 @@
+{
+  "title": "BAKIT MABILIS UMINIT ANG PHONE HABANG NAGCHA-CHARGE?! — Tech with Koko 3D Short",
+  "duration": 30,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "realistic-living-room-pbr" },
+      { "id": "lithium-battery-thermal-core" },
+      { "id": "realistic-home-studio-finale" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "marco" }
+    ],
+    "props": [
+      { "id": "kenney-kaykit-living-room" },
+      { "id": "thermal-battery-cells" },
+      { "id": "kenney-kaykit-office-studio" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-living-room-hook",
+      "start": 0,
+      "end": 225,
+      "shot": "shot-1-living-room-hook",
+      "purpose": "Realistic 3D living room: Koko welcomes viewers to Tech with Koko then points at Marco gaming while charging his phone"
+    },
+    {
+      "id": "scene-2-tech-thermal-lab",
+      "start": 225,
+      "end": 610,
+      "shot": "shot-2-tech-thermal-lab",
+      "purpose": "Realistic hardware & thermal diagnostics lab: Double heat stress from fast charging plus heavy CPU gaming damages battery health"
+    },
+    {
+      "id": "scene-3-studio-finale",
+      "start": 610,
+      "end": 900,
+      "shot": "shot-3-studio-finale",
+      "purpose": "Realistic sunlit home studio: Marco realizes why his battery health dropped and Koko delivers the subscribe CTA"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-living-room-hook",
+      "start": 0,
+      "end": 225,
+      "environment": "realistic-living-room-pbr",
+      "characters": ["koko", "marco"],
+      "props": ["kenney-kaykit-living-room"]
+    },
+    {
+      "id": "shot-2-tech-thermal-lab",
+      "start": 225,
+      "end": 610,
+      "environment": "lithium-battery-thermal-core",
+      "characters": ["koko"],
+      "props": ["thermal-battery-cells"]
+    },
+    {
+      "id": "shot-3-studio-finale",
+      "start": 610,
+      "end": 900,
+      "environment": "realistic-home-studio-finale",
+      "characters": ["koko", "marco"],
+      "props": ["kenney-kaykit-office-studio"]
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 225, "actor": "koko", "act": "wave", "expr": "happy" },
+      { "id": "a-2", "start": 225, "end": 610, "actor": "koko", "act": "point", "expr": "worried" },
+      { "id": "a-3", "start": 610, "end": 900, "actor": "koko", "act": "cheer", "expr": "happy" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 225, "move": "heroPushIn" },
+      { "id": "c-2", "start": 225, "end": 610, "move": "dollyZoom-vertigo" },
+      { "id": "c-3", "start": 610, "end": 900, "move": "orbit-snapZoom" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 225, "cue": "tech-with-koko-living-room" },
+      { "id": "s-2", "start": 225, "end": 610, "cue": "thermal-lab-underscore" },
+      { "id": "s-3", "start": 610, "end": 900, "cue": "sunny-studio-outro" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 90, "text": "Hey guys! Welcome back sa Tech with Koko!" },
+      { "id": "cap-2", "start": 91, "end": 224, "text": "Bakit sobrang init ng phone mo pag nagge-games ka habang naka-charge?!" },
+      { "id": "cap-3", "start": 225, "end": 422, "text": "Double heat stress 'yan! Umiinit na ang battery sa fast charging—tapos todo-kayod pa ang CPU!" },
+      { "id": "cap-4", "start": 423, "end": 609, "text": "Sobrang init ang #1 kalaban ng Lithium-Ion—kaya mabilis bumagsak ang battery health mo!" },
+      { "id": "cap-5", "start": 610, "end": 740, "text": "Marco: 'Whoa! Kaya pala 78% na lang battery health ng phone ko!'" },
+      { "id": "cap-6", "start": 741, "end": 838, "text": "Pahinga muna habang nagcha-charge para tumagal ang phone!" },
+      { "id": "cap-7", "start": 839, "end": 900, "text": "Hit the subscribe button!" }
+    ]
+  }
+}

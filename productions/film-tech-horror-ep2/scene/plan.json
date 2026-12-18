@@ -1,0 +1,125 @@
+{
+  "title": "TECH HORROR EP. 2: BAKIT NAKAILAW PA RIN ANG WEBCAM KAHIT WALANG WI-FI?! — Tech with Koko",
+  "duration": 51,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "dark-bedroom-305am" },
+      { "id": "hidden-ssd-cache-vault" },
+      { "id": "midnight-street-evil-twin" },
+      { "id": "bedroom-speaker-cliffhanger" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "shadow" }
+    ],
+    "props": [
+      { "id": "laptop-unplugged-router" },
+      { "id": "ssd-drive-vault" },
+      { "id": "rogue-wifi-van" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-ep2-recap",
+      "start": 0,
+      "end": 373,
+      "shot": "shot-1-ep2-recap",
+      "purpose": "Dark 3:05 AM bedroom: Continuation from Ep. 1—Wi-Fi is unplugged, yet the green webcam LED stays ON as the shadow retreats outside"
+    },
+    {
+      "id": "scene-2-hidden-ssd",
+      "start": 373,
+      "end": 750,
+      "shot": "shot-2-hidden-ssd",
+      "purpose": "Hidden SSD storage vault: Offline RAT malware silently buffers recorded video into a hidden local folder waiting for internet"
+    },
+    {
+      "id": "scene-3-evil-twin-street",
+      "start": 750,
+      "end": 1060,
+      "shot": "shot-3-evil-twin-street",
+      "purpose": "Foggy midnight street outside Koko's house: A black van broadcasts a rogue Evil Twin Wi-Fi hotspot that auto-connects nearby laptops"
+    },
+    {
+      "id": "scene-4-voice-cliffhanger",
+      "start": 1060,
+      "end": 1530,
+      "shot": "shot-4-voice-cliffhanger",
+      "purpose": "Dark bedroom cliffhanger: Koko opens Task Manager, finds a 2GB watching_you.mp4 file, and his speakers play back his own voice!"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-ep2-recap",
+      "start": 0,
+      "end": 373,
+      "environment": "dark-bedroom-305am",
+      "characters": ["koko", "shadow"],
+      "props": ["laptop-unplugged-router"]
+    },
+    {
+      "id": "shot-2-hidden-ssd",
+      "start": 373,
+      "end": 750,
+      "environment": "hidden-ssd-cache-vault",
+      "characters": ["koko"],
+      "props": ["ssd-drive-vault"]
+    },
+    {
+      "id": "shot-3-evil-twin-street",
+      "start": 750,
+      "end": 1060,
+      "environment": "midnight-street-evil-twin",
+      "characters": ["koko"],
+      "props": ["rogue-wifi-van"]
+    },
+    {
+      "id": "shot-4-voice-cliffhanger",
+      "start": 1060,
+      "end": 1530,
+      "environment": "bedroom-speaker-cliffhanger",
+      "characters": ["koko"],
+      "props": ["laptop-unplugged-router"]
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 373, "actor": "koko", "act": "eureka", "expr": "surprised" },
+      { "id": "a-2", "start": 373, "end": 750, "actor": "koko", "act": "point", "expr": "worried" },
+      { "id": "a-3", "start": 750, "end": 1060, "actor": "koko", "act": "shrug", "expr": "surprised" },
+      { "id": "a-4", "start": 1060, "end": 1530, "actor": "koko", "act": "eureka", "expr": "surprised" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 373, "move": "bedroom-tension-dolly" },
+      { "id": "c-2", "start": 373, "end": 750, "move": "ssd-vault-push" },
+      { "id": "c-3", "start": 750, "end": 1060, "move": "midnight-street-pan" },
+      { "id": "c-4", "start": 1060, "end": 1530, "move": "speaker-shock-zoom" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 373, "cue": "ep2-dark-bedroom-drone" },
+      { "id": "s-2", "start": 373, "end": 750, "cue": "ssd-write-glitch-pulse" },
+      { "id": "s-3", "start": 750, "end": 1060, "cue": "evil-twin-signal-hum" },
+      { "id": "s-4", "start": 1060, "end": 1530, "cue": "speaker-feedback-cliffhanger" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 256, "text": "This is Tech with Koko—Episode 2! Pinatay ko na ang Wi-Fi... pero nakailaw PA RIN ang webcam ko!" },
+      { "id": "cap-2", "start": 257, "end": 372, "text": "Paano pa rin nakakarecord ang hacker kung wala namang internet sa bahay?!" },
+      { "id": "cap-3", "start": 373, "end": 569, "text": "Una: may mga offline RAT malware na patuloy nagre-record sa hidden folder ng SSD mo!" },
+      { "id": "cap-4", "start": 570, "end": 749, "text": "Naghihintay lang 'yan na magka-Wi-Fi ka ulit—tapos tahimik niyang ia-upload lahat!" },
+      { "id": "cap-5", "start": 750, "end": 913, "text": "Pangalawa: baka naka-auto-connect ang laptop mo sa fake 'Free Wi-Fi' sa labas..." },
+      { "id": "cap-6", "start": 914, "end": 1059, "text": "...ang tawag diyan ay EVIL TWIN hotspot na naka-park malapit sa bahay mo!" },
+      { "id": "cap-7", "start": 1060, "end": 1350, "text": "Pagbukas ko ng Task Manager—may 2GB na 'watching_you.mp4'... tapos BIGLANG NAG-PLAY SA SPEAKER ANG SARILI KONG BOSES!!" },
+      { "id": "cap-8", "start": 1351, "end": 1530, "text": "Pati mic ko na-hack?! Abangan sa Episode 3... Hit the subscribe button!" }
+    ]
+  }
+}

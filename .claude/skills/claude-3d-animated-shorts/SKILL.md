@@ -61,6 +61,45 @@ Migrated scenes use the old clips for pose and prop anchors. Author new scenes w
 - **Outdoor rail world** (`world.js`): track, telegraph poles, a day or dusk sky, a train. `?chase=1` adds a desert recolour, mesas, saguaros, a steam train and galloping horses (test only).
 - Keep complex contacts readable with a simple native grip and a clear support pose. Keep hero acting to 2–4 leads while background NPCs enrich the setting.
 
+### RicksClips Realism & Anti-AI-Slop Craft Standard (MANDATORY)
+Every new episode MUST feel like a real, handcrafted **RicksClips** 3D short—never generic "AI slop":
+1. **Grounded Feet & Zero Clipping (CRITICAL):**
+   - Characters stand on `y = 0`—**NEVER let shoes or ankles sink into thick rugs, furniture, or floor meshes!**
+   - Always use `createFlatRug(parent, x, z, w, d)` or `putProp(..., 'rug_*')` (which automatically flattens carpets to `<= 0.014m`), and keep at least `0.65m` Z-clearance between standing actors and background couches/desks so limbs never intersect props.
+   - **Never guess `y` heights for tabletop props (laptops, lamps, books)!** Always measure the actual top surface of the supporting desk/table via `const topY = new THREE.Box3().setFromObject(deskObj).max.y;` and pass `{ y: topY }` so every tabletop item sits 100% flush with zero floating gaps.
+   - **Never park bikes or large foreground props behind/across characters' legs** — always stage bikes in a clear lane or parked neatly against a wall (`z <= -1.1`).
+   - Verify by eye in `final.mp4.shots.jpg` that **both shoes of every standing character are 100% visible resting cleanly on the floor**.
+2. **Real-World Architectural Sets & Cohesive Color Palette (ZERO Abstract Void Slop!):**
+   - **NEVER use pitch-black voids with floating neon cylinders, spinning octahedron gems, or cartoon bullseye rings on the floor!** Even for technical explainers (battery heat, CPU, cloud, GPS), stage characters inside **grounded, believable architectural locations** that **directly match the episode's story** (e.g., Koko's student bedroom with his study desk & laptop, a barangay kanto, a school eskinita, a server corridor, an airport gate, or a hardware repair bench) — **never recycle the same generic living room or oak-slat studio across unrelated stories!**
+   - Use real CC0 Kenney/KayKit 3D props via `putProp()` and muted architectural PBR textures via `createPbrTextures()` (`woodFloor`, `concrete`, `asphalt`, `plaster`, `brick`, `wovenRug`, `serverTile`) plus subtle `createSunShafts({ opacity: 0.05 })`.
+   - Avoid harsh neon-yellow rugs, bright cartoon-orange bricks, blank placeholder picture frames, or clashing saturated walls—realistic muted environments make the flat white-headed Styx stickmen pop cleanly!
+3. **Cinema-Grade Camera Grammar (`createCameraDirector` — No Gimmicky Zooms):**
+   - Keep camera FOV natural and stable (`36°–42°`). Never use extreme fish-eye jumps (`45° -> 23°`), unmotivated shaky cam, or crooked tilts that make the shot look broken.
+   - Use **subtle, motivated moves** with smooth cubic easing:
+     - `heroPushIn`: gentle low-angle push-in (`±0.6m`) with barely-perceptible handheld breathing (`0.008–0.01`).
+     - `snapZoom`: clean comedic punch-in (`39° -> 33°`) that keeps the full character framed without chopping off heads or arms.
+     - `whipPan`: smooth ease-in-out pan that lands dead-center on the reacting character (never cutting a character in half at the screen edge!).
+     - `dollyZoom`: true optical Vertigo (`vertigoDistance`) keeping subject height locked while shifting FOV smoothly (`42° -> 31°`) with subtle Dutch tilt (`<= 0.025 rad`).
+   - Enable gentle shallow Bokeh DOF (`cam.setDOF({ enabled: true, focus: <distToHero>, aperture: 0.007–0.01 })`) so the background falls into soft film blur while stickman faces stay tack-sharp.
+4. **Strict 9:16 Viewport Composition:**
+   - Every featured character must be **100% inside the 9:16 frame** (shoes clearly visible above bottom edge, heads cleanly below the `20%` top borderless subtitle zone, zero half-cropped arms or heads on the left/right edges).
+   - If `final.mp4.shots.jpg` reveals ANY sunken feet, cropped characters, awkward zoom framing, abstract neon void, backwards-facing screen, or unrelated prop, **fix and re-render before delivering to the user**.
+5. **Physical Acting, Story-Relevant Props & Physically Accurate Device Orientation (MANDATORY):**
+   - **Story-Relevant Props ONLY:** Never shove unrelated props into a character's hands (e.g., NEVER give a character a random laptop in a smartphone episode!). Every prop must directly belong to the script.
+   - **Screens MUST Face the Character Using Them (`facing: 'user'` default):** Whenever a character is *using* a smartphone or laptop (`holdPhone`, `holdLaptop`, `coding`), the screen MUST face **the character's eyes**, NEVER backwards toward the audience! `equipProp()` enforces `facing: 'user'` automatically via `resolveHeldPropPose()`—when a character faces the camera (`front`), the audience naturally sees the realistic beveled metallic **back** of the smartphone (triple-camera island, frosted glass) or aluminum laptop lid. Only pass `facing: 'camera'` when the character literally turns a device around to show the audience.
+   - **Never use primitive box/wire slop:** Always use beveled realistic `createHeldPhone()` / `createHeldLaptop()` or real CC0 `.glb`/`.gltf` models—zero stiff stick "antennas" or flat neon blocks.
+   - **Real Grounded Walking / Sprinting:** Never slide characters across the floor like ice-skating! Always use `walkAlong(actor, fromPos, toPos, u, { run, arriveAct, strideMeters })` which drives `realWalk` / `realRun` with stride phase locked to actual distance traveled, knee bend, hip lift, counter-swinging arms, and automatic front-facing turn on arrival.
+6. **Expressive Mouth & Lip-Sync Animation When Speaking (MANDATORY):**
+   - **NEVER leave a talking character's mouth frozen or closed!** Note that body acts (`wave`, `point`, `present`, `holdPhone`, `holdLaptop`, `realWalk`, `cheer`, and even `talk`) do **NOT** automatically open the mouth unless `actor.state.talk` or `actor.state.vis` is set!
+   - **Preview / Pre-Narration Cuts:** Always set `actor.state.talk = true` on the active speaker during their caption frames (and `false` for silent listeners so only the speaking character's mouth moves).
+   - **Real Audio-Driven Lip-Sync (MANDATORY whenever blending uploaded narration audio):**
+     1. Run `node .claude/skills/claude-3d-animated-shorts/engine/tools/extract-lipsync.mjs "<narration.wav>" "<episode>/scene/lipsync.json" --duration <sec> --fps 30` to analyze per-frame RMS loudness & vowel shape into visemes (`'M'` closed on pauses/silences, `'A'` wide open, `'E'` mid-wide, `'O'` rounded).
+     2. Fetch `./lipsync.json` in `scene.mjs` and assign `actor.state.vis = isSpeaking ? (lipsync.visemes[f] || 'M') : 'M'` (with `actor.state.talk = false` so the exact audio viseme controls every frame without flapping during pauses!).
+     3. Ensure ONLY the active speaker's mouth moves on each line (e.g., when Marco speaks his line, `marco.state.vis` uses `lipsync.visemes[f]` while `koko.state.vis = 'M'`).
+7. **Animated Subscribe Button + Cursor Click CTA (MANDATORY on Ending CTA):**
+   - Whenever the episode delivers the ending **"Hit the subscribe button!"** CTA (final ~2–2.5 seconds), ALWAYS render the real YouTube-style red **SUBSCRIBE** pill button with an animated mouse cursor gliding in and clicking it (flipping to **SUBSCRIBED** with a checkmark, click ripple, and ringing gold bell) using `drawSubscribeButtonCTA(compCtx, width, height, ctaProgress)` from `/styx/cinematic.mjs`!
+   - Pair the exact click frame (`ctaProgress ≈ 0.48`) with a crisp mouse-click + notification bell *ding* in `sfx.wav` so the CTA feels punchy and high-craft.
+
 ## 4. Shots
 Write each shot as `shot(t0, (t) => { …pose people…; look(camPos, target, fov); })`.
 - Before building, make a compact beat list with the timestamp or spoken cue, the visible action and reaction, the framing or camera move, and any caption or sound cue. Use it to check that every major beat reads in the picture and that the intended props and poses are feasible with the local rigs.

@@ -1,0 +1,105 @@
+{
+  "title": "BAKIT MARAMING TAO ANG NAHUHUMALING SA AI?! — Tech with Koko 3D Short",
+  "duration": 30,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "sunny-barangay-kanto" },
+      { "id": "realistic-ai-studio-lab" },
+      { "id": "golden-hour-barangay-kanto" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "jordan" }
+    ],
+    "props": [
+      { "id": "kanto-sari-sari-street" },
+      { "id": "ai-studio-monitor" },
+      { "id": "kanto-sunset-props" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-kanto-hook",
+      "start": 0,
+      "end": 225,
+      "shot": "shot-1-kanto-hook",
+      "purpose": "Sunny barangay kanto: Koko walks in and asks Jordan why so many people are hooked on using AI"
+    },
+    {
+      "id": "scene-2-ai-studio-lab",
+      "start": 225,
+      "end": 610,
+      "shot": "shot-2-ai-studio-lab",
+      "purpose": "Modern AI tech studio: Koko explains instant answers, 24/7 availability, and feeling like having a personal genius assistant"
+    },
+    {
+      "id": "scene-3-kanto-sunset-finale",
+      "start": 610,
+      "end": 900,
+      "shot": "shot-3-kanto-sunset-finale",
+      "purpose": "Golden-hour barangay kanto: Jordan laughs & relates, Koko delivers takeaway and animated Subscribe CTA"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-kanto-hook",
+      "start": 0,
+      "end": 225,
+      "environment": "sunny-barangay-kanto",
+      "characters": ["koko", "jordan"],
+      "props": ["kanto-sari-sari-street"]
+    },
+    {
+      "id": "shot-2-ai-studio-lab",
+      "start": 225,
+      "end": 610,
+      "environment": "realistic-ai-studio-lab",
+      "characters": ["koko"],
+      "props": ["ai-studio-monitor"]
+    },
+    {
+      "id": "shot-3-kanto-sunset-finale",
+      "start": 610,
+      "end": 900,
+      "environment": "golden-hour-barangay-kanto",
+      "characters": ["koko", "jordan"],
+      "props": ["kanto-sunset-props"]
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 225, "actor": "koko", "act": "wave", "expr": "happy" },
+      { "id": "a-2", "start": 225, "end": 610, "actor": "koko", "act": "present", "expr": "happy" },
+      { "id": "a-3", "start": 610, "end": 900, "actor": "koko", "act": "cheer", "expr": "happy" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 225, "move": "heroPushIn" },
+      { "id": "c-2", "start": 225, "end": 610, "move": "dollyZoom-vertigo" },
+      { "id": "c-3", "start": 610, "end": 900, "move": "orbit-snapZoom" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 225, "cue": "kanto-morning-groove" },
+      { "id": "s-2", "start": 225, "end": 610, "cue": "tech-lab-pulse" },
+      { "id": "s-3", "start": 610, "end": 900, "cue": "kanto-sunset-subscribe-click" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 89, "text": "Hey guys! Welcome back sa Tech with Koko!" },
+      { "id": "cap-2", "start": 90, "end": 224, "text": "Bakit nga ba sobrang daming tao ang nahuhumaling sa paggamit ng AI?!" },
+      { "id": "cap-3", "start": 225, "end": 429, "text": "Una, instant sagot agad! Kahit anong tanong, coding, o essay—segundo lang, tapos na!" },
+      { "id": "cap-4", "start": 430, "end": 609, "text": "Pangalawa, 24/7 ready siya—parang may personal genius assistant ka sa bulsa mo!" },
+      { "id": "cap-5", "start": 610, "end": 715, "text": "Jordan: 'Kaya pala kahit assignment o trabaho, AI na agad tanong ko!'" },
+      { "id": "cap-6", "start": 716, "end": 833, "text": "Tandaan: tool lang ang AI—ikaw pa rin ang bida!" },
+      { "id": "cap-7", "start": 834, "end": 900, "text": "Hit the subscribe button!" }
+    ]
+  }
+}

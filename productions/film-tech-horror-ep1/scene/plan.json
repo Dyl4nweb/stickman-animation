@@ -1,0 +1,125 @@
+{
+  "title": "TECH HORROR EP. 1: MAY KAKAIBA HABANG NAGCO-CODE AKO NG 3AM... — Tech with Koko",
+  "duration": 44,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "dark-bedroom-desk-3am" },
+      { "id": "creepy-flickering-hallway" },
+      { "id": "red-rat-cyber-chamber" },
+      { "id": "dark-bedroom-cliffhanger" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "shadow" }
+    ],
+    "props": [
+      { "id": "laptop-and-webcam-led" },
+      { "id": "hallway-door-and-bulb" },
+      { "id": "rat-warning-monolith" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-3am-coding",
+      "start": 0,
+      "end": 376,
+      "shot": "shot-1-3am-coding",
+      "purpose": "Dark 3AM home bedroom: Koko opens with Tech with Koko intro, then notices the room lights flicker while coding alone"
+    },
+    {
+      "id": "scene-2-creepy-hallway",
+      "start": 376,
+      "end": 699,
+      "shot": "shot-2-creepy-hallway",
+      "purpose": "Creepy flickering hallway: Koko checks behind him as a shadow figure vanishes in the corridor, and his webcam LED turns on alone"
+    },
+    {
+      "id": "scene-3-rat-reveal",
+      "start": 699,
+      "end": 1040,
+      "shot": "shot-3-rat-reveal",
+      "purpose": "Crimson cyber-horror terminal: Koko explains Remote Access Trojans (RAT) from free cracked software hijacking webcams"
+    },
+    {
+      "id": "scene-4-cliffhanger",
+      "start": 1040,
+      "end": 1320,
+      "shot": "shot-4-cliffhanger",
+      "purpose": "Dark bedroom cliffhanger: Koko unplugs Wi-Fi, yet the green webcam LED blinks back ON as the shadow appears at the window"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-3am-coding",
+      "start": 0,
+      "end": 376,
+      "environment": "dark-bedroom-desk-3am",
+      "characters": ["koko"],
+      "props": ["laptop-and-webcam-led"]
+    },
+    {
+      "id": "shot-2-creepy-hallway",
+      "start": 376,
+      "end": 699,
+      "environment": "creepy-flickering-hallway",
+      "characters": ["koko", "shadow"],
+      "props": ["hallway-door-and-bulb"]
+    },
+    {
+      "id": "shot-3-rat-reveal",
+      "start": 699,
+      "end": 1040,
+      "environment": "red-rat-cyber-chamber",
+      "characters": ["koko"],
+      "props": ["rat-warning-monolith"]
+    },
+    {
+      "id": "shot-4-cliffhanger",
+      "start": 1040,
+      "end": 1320,
+      "environment": "dark-bedroom-cliffhanger",
+      "characters": ["koko", "shadow"],
+      "props": ["laptop-and-webcam-led"]
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 376, "actor": "koko", "act": "wave", "expr": "happy" },
+      { "id": "a-2", "start": 376, "end": 699, "actor": "koko", "act": "shrug", "expr": "worried" },
+      { "id": "a-3", "start": 699, "end": 1040, "actor": "koko", "act": "eureka", "expr": "surprised" },
+      { "id": "a-4", "start": 1040, "end": 1320, "actor": "koko", "act": "shrug", "expr": "surprised" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 376, "move": "bedroom-slow-creep-in" },
+      { "id": "c-2", "start": 376, "end": 699, "move": "hallway-suspense-pan" },
+      { "id": "c-3", "start": 699, "end": 1040, "move": "cyber-horror-orbit" },
+      { "id": "c-4", "start": 1040, "end": 1320, "move": "cliffhanger-vertigo-zoom" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 376, "cue": "midnight-coding-drone" },
+      { "id": "s-2", "start": 376, "end": 699, "cue": "hallway-flicker-sting" },
+      { "id": "s-3", "start": 699, "end": 1040, "cue": "rat-alarm-pulse" },
+      { "id": "s-4", "start": 1040, "end": 1320, "cue": "cliffhanger-heartbeat-drop" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 183, "text": "This is Tech with Koko! Hit subscribe—pero wait lang, may kakaiba dito sa bahay..." },
+      { "id": "cap-2", "start": 184, "end": 375, "text": "3:00 AM habang nagco-code ako mag-isa, biglang nag-flicker ang ilaw at gumalaw ang mouse ko!" },
+      { "id": "cap-3", "start": 376, "end": 548, "text": "Parang may nakatingin sa likod ko... paglingon ko sa pinto, may anino sa hallway!" },
+      { "id": "cap-4", "start": 549, "end": 698, "text": "Pagbalik ko sa laptop—UMILAW MAG-ISA YUNG GREEN WEBCAM LED!!" },
+      { "id": "cap-5", "start": 699, "end": 880, "text": "Real tech horror 'to: ang tawag diyan ay RAT—Remote Access Trojan!" },
+      { "id": "cap-6", "start": 881, "end": 1039, "text": "Nakukuha 'yan sa 'free cracked apps'—kaya nakikita ka ng hacker sa webcam mo!" },
+      { "id": "cap-7", "start": 1040, "end": 1200, "text": "Pinatay ko agad ang Wi-Fi... pero WAIT—bakit nakailaw PA RIN ang webcam?!" },
+      { "id": "cap-8", "start": 1201, "end": 1320, "text": "Abangan sa Episode 2... Hit the subscribe button!" }
+    ]
+  }
+}

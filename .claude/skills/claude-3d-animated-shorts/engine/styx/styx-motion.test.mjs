@@ -1,6 +1,6 @@
 import { strict as assert } from 'node:assert';
 import { test } from 'node:test';
-import { applyStyxHands, placeStyxRoot, poseAngles, viewFor, styxExpression } from './styx-motion.mjs';
+import { applyStyxHands, applyStyxViseme, placeStyxRoot, poseAngles, viewFor, styxExpression } from './styx-motion.mjs';
 
 test('projected limb angles match right, mirrored left, and folded bone directions', () => {
   const a = poseAngles([0, 1], [1, 1], [1, 0], 1);
@@ -42,4 +42,20 @@ test('grounds a root and selects a clear position between overlapping bounds', (
   assert.deepEqual(placeStyxRoot(root, staging), [0,.55,1.25]);
   assert.deepEqual(placeStyxRoot([2, 1, 0], staging), [2,.55,0]);
   assert.deepEqual(root, [0,-3,.75]);
+});
+
+test('applyStyxViseme drives closed and open speech visemes with head emphasis', () => {
+  const closed = { hd: 0, hy: 0, brow: 0 };
+  applyStyxViseme(closed, 'M', 12);
+  assert.equal(closed.vis, 'M');
+  assert.equal(closed.brow, 0);
+
+  const open = { hd: 0, hy: 0, brow: 0 };
+  applyStyxViseme(open, 'A', 12);
+  assert.equal(open.vis, 'A');
+  assert.ok(open.brow > 0, 'speaking viseme adds expressive brow lift');
+
+  const fallback = {};
+  applyStyxViseme(fallback, 'INVALID', 5);
+  assert.equal(fallback.vis, 'M');
 });

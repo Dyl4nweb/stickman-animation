@@ -1,0 +1,42 @@
+{
+  "lead": {
+    "id": "koko-student",
+    "base": "youngman",
+    "look": {
+      "hair": "#1b191e",
+      "hairStyle": "curly",
+      "hat": null,
+      "mustache": false,
+      "glasses": true,
+      "outfit": "vest",
+      "main": "#7a828e",
+      "second": "#7a828e",
+      "accent": "#222730",
+      "pants": "#1b1f26",
+      "shoe": "#181a20"
+    },
+    "shape": {
+      "w": 0.98
+    }
+  },
+  "shadow": {
+    "id": "shadow-entity",
+    "base": "youngman",
+    "look": {
+      "hair": "#09090b",
+      "hairStyle": "part",
+      "hat": null,
+      "mustache": false,
+      "glasses": false,
+      "outfit": "vest",
+      "main": "#09090b",
+      "second": "#18181b",
+      "accent": "#000000",
+      "pants": "#09090b",
+      "shoe": "#000000"
+    },
+    "shape": {
+      "w": 1.08
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "title": "RICKSCLIPS-STYLE 3D DEMO — Tech with Koko",
+  "duration": 15,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "realistic-3d-home-studio" },
+      { "id": "studio-reaction-whip-pan" },
+      { "id": "studio-vertigo-reveal" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "marco" }
+    ],
+    "props": [
+      { "id": "kenney-kaykit-pbr-studio" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-hero-push",
+      "start": 0,
+      "end": 150,
+      "shot": "shot-1-hero-push",
+      "purpose": "Realistic 3D home studio with Kenney/KayKit furniture, PBR hardwood floor, sun shafts, bokeh DOF, and low-angle heroPushIn"
+    },
+    {
+      "id": "scene-2-whip-snap",
+      "start": 150,
+      "end": 300,
+      "shot": "shot-2-whip-snap",
+      "purpose": "RicksClips whipPan between Koko and Marco followed by a fast comedic snapZoom punch-in"
+    },
+    {
+      "id": "scene-3-vertigo-reveal",
+      "start": 300,
+      "end": 450,
+      "shot": "shot-3-vertigo-reveal",
+      "purpose": "Dramatic RicksClips dollyZoom (Vertigo + Dutch tilt) on Koko's shocked reveal"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-hero-push",
+      "start": 0,
+      "end": 150,
+      "environment": "realistic-3d-home-studio",
+      "characters": ["koko", "marco"],
+      "props": ["kenney-kaykit-pbr-studio"]
+    },
+    {
+      "id": "shot-2-whip-snap",
+      "start": 150,
+      "end": 300,
+      "environment": "studio-reaction-whip-pan",
+      "characters": ["koko", "marco"],
+      "props": ["kenney-kaykit-pbr-studio"]
+    },
+    {
+      "id": "shot-3-vertigo-reveal",
+      "start": 300,
+      "end": 450,
+      "environment": "studio-vertigo-reveal",
+      "characters": ["koko", "marco"],
+      "props": ["kenney-kaykit-pbr-studio"]
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 150, "actor": "koko", "act": "wave", "expr": "happy" },
+      { "id": "a-2", "start": 150, "end": 300, "actor": "marco", "act": "shrug", "expr": "surprised" },
+      { "id": "a-3", "start": 300, "end": 450, "actor": "koko", "act": "eureka", "expr": "surprised" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 150, "move": "heroPushIn" },
+      { "id": "c-2", "start": 150, "end": 300, "move": "whipPan-snapZoom" },
+      { "id": "c-3", "start": 300, "end": 450, "move": "dollyZoom-vertigo" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 150, "cue": "upbeat-studio-intro" },
+      { "id": "s-2", "start": 150, "end": 300, "cue": "whip-snap-pop" },
+      { "id": "s-3", "start": 300, "end": 450, "cue": "vertigo-dramatic-sting" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 149, "text": "Hey guys! Welcome back sa Tech with Koko—new 3D studio upgrade!" },
+      { "id": "cap-2", "start": 150, "end": 299, "text": "Marco: 'Whoa! Totoong 3D room, sun shafts, at cinematic blur?!'" },
+      { "id": "cap-3", "start": 300, "end": 450, "text": "At may Vertigo Dolly-Zoom pa—Hit the subscribe button!" }
+    ]
+  }
+}

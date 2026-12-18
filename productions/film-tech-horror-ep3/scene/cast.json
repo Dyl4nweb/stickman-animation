@@ -1,0 +1,22 @@
+{
+  "lead": {
+    "id": "koko-student",
+    "base": "youngman",
+    "look": {
+      "hair": "#1b191e",
+      "hairStyle": "curly",
+      "hat": null,
+      "mustache": false,
+      "glasses": true,
+      "outfit": "vest",
+      "main": "#7a828e",
+      "second": "#7a828e",
+      "accent": "#222730",
+      "pants": "#1b1f26",
+      "shoe": "#181a20"
+    },
+    "shape": {
+      "w": 0.98
+    }
+  }
+}

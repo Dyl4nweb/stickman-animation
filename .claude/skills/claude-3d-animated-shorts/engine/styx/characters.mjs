@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {Character, LOOKS, SHAPES, LOOK_LIGHT, setFaceLight, withCardTree} from './local/kit.mjs';
-import {applyStyxHands, placeStyxRoot, poseAngles, styxExpression, viewFor} from './styx-motion.mjs';
+import {applyStyxHands, applyStyxViseme, applyEnhancedAct, ENHANCED_ACTS, placeStyxRoot, poseAngles, styxExpression, viewFor} from './styx-motion.mjs';
+import {resolveHeldPropPose} from './cinematic.mjs';
 import {getStyxFaceKey} from './lighting.mjs';
 
 import {registerCharacter} from './cast-registry.mjs';
@@ -149,8 +150,20 @@ export function updateStyxCharacters(scene, camera, seconds, tod='day', mood=0) 
       scale=rootScale.x*1.21;
       overridePose=(pose, view)=>projectBones(legacy,pose,view);
     } else {
-      if (person.staging) renderPerson={...person,p:placeStyxRoot(person.p,person.staging)};
-      if (person.hands) overridePose=pose=>applyStyxHands(pose,person.hands);
+      const hasEnhancedAct = ENHANCED_ACTS.has(person.act);
+      if (hasEnhancedAct) renderPerson = { ...renderPerson, act: 'idle' };
+      // Front/back views must always use dir: 1 (negative scale.x in front view causes a 1px card seam across the face!)
+      if ((renderPerson.view ?? 'front') !== 'side' && renderPerson.dir === -1) {
+        renderPerson = { ...renderPerson, dir: 1 };
+      }
+      if (person.staging) renderPerson={...renderPerson,p:placeStyxRoot(renderPerson.p,person.staging)};
+      if (hasEnhancedAct || person.hands || person.vis) {
+        overridePose = (pose, view) => {
+          if (hasEnhancedAct) applyEnhancedAct(pose, person, frame, view);
+          if (person.hands) applyStyxHands(pose, person.hands);
+          if (person.vis) applyStyxViseme(pose, person.vis, frame);
+        };
+      }
     }
     if (!slot.parent) scene.add(slot);
     let poseSnapshot;
@@ -164,8 +177,27 @@ export function updateStyxCharacters(scene, camera, seconds, tod='day', mood=0) 
       slot.clear();
       slot.add(visual);
     }
+    let worldReady = false;
     for (const [prop,name] of actor.attachments ?? []) {
-      visual.getObjectByName(name).add(prop);
+      const anchor = visual.getObjectByName(name);
+      if (!anchor) continue;
+      if (prop.userData?.keepUpright) {
+        if (!worldReady) {
+          slot.updateMatrixWorld(true);
+          worldReady = true;
+        }
+        const wp = anchor.getWorldPosition(new THREE.Vector3());
+        const resolved = resolveHeldPropPose(person.view ?? 'front', person.dir ?? 1, {
+          facing: prop.userData.facing ?? 'user',
+          offset: prop.userData.worldOffset ?? [0, 0, 0],
+          rot: prop.userData.worldRot ?? [0, 0, 0],
+        });
+        if (prop.parent !== slot) slot.add(prop);
+        prop.position.set(wp.x + resolved.offset[0], wp.y + resolved.offset[1], wp.z + resolved.offset[2]);
+        prop.rotation.set(resolved.rot[0], resolved.rot[1], resolved.rot[2]);
+      } else {
+        anchor.add(prop);
+      }
     }
   }
   if (diagnostics) console.info("Styx cast",JSON.stringify(diagnostics));

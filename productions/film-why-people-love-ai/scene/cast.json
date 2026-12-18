@@ -1,0 +1,37 @@
+{
+  "lead": {
+    "id": "koko",
+    "base": "youngman",
+    "look": {
+      "hair": "#1b191e",
+      "hairStyle": "curly",
+      "glasses": true,
+      "hat": null,
+      "mustache": false,
+      "outfit": "vest",
+      "main": "#7a828e",
+      "second": "#7a828e",
+      "accent": "#222730",
+      "pants": "#1b1f26",
+      "shoe": "#181a20"
+    }
+  },
+  "jordan": {
+    "id": "jordan",
+    "base": "youngman",
+    "look": {
+      "hair": "#1c1917",
+      "hairStyle": "slick",
+      "glasses": false,
+      "hat": "cap",
+      "hatCol": "#1e3a5f",
+      "mustache": false,
+      "outfit": "vest",
+      "main": "#b45309",
+      "second": "#92400e",
+      "accent": "#1e293b",
+      "pants": "#1f2937",
+      "shoe": "#181a20"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "title": "TECH HORROR EP. 3: PAANO PATAYIN ANG SPYWARE SA 3 SECONDS?! — Tech with Koko",
+  "duration": 22,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "dark-bedroom-speaker-panic" },
+      { "id": "safe-mode-shield-chamber" },
+      { "id": "sunny-morning-bedroom-finale" }
+    ],
+    "characters": [
+      { "id": "koko" }
+    ],
+    "props": [
+      { "id": "laptop-and-desk" },
+      { "id": "cyber-shield-rings" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-speaker-panic",
+      "start": 0,
+      "end": 167,
+      "shot": "shot-1-speaker-panic",
+      "purpose": "Dark bedroom continuation: Laptop speakers play Koko's own voice; Koko asks how to kill spyware fast"
+    },
+    {
+      "id": "scene-2-safe-mode-purge",
+      "start": 167,
+      "end": 520,
+      "shot": "shot-2-safe-mode-purge",
+      "purpose": "Safe Mode cyber chamber: Force shutdown, boot into Safe Mode, wipe malware, and restore glowing emerald shields"
+    },
+    {
+      "id": "scene-3-morning-victory",
+      "start": 520,
+      "end": 660,
+      "shot": "shot-3-morning-victory",
+      "purpose": "Bright morning bedroom finale: Webcam LED is finally OFF, laptop is clean, and Koko delivers the subscribe CTA"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-speaker-panic",
+      "start": 0,
+      "end": 167,
+      "environment": "dark-bedroom-speaker-panic",
+      "characters": ["koko"],
+      "props": ["laptop-and-desk"]
+    },
+    {
+      "id": "shot-2-safe-mode-purge",
+      "start": 167,
+      "end": 520,
+      "environment": "safe-mode-shield-chamber",
+      "characters": ["koko"],
+      "props": ["cyber-shield-rings"]
+    },
+    {
+      "id": "shot-3-morning-victory",
+      "start": 520,
+      "end": 660,
+      "environment": "sunny-morning-bedroom-finale",
+      "characters": ["koko"],
+      "props": ["laptop-and-desk"]
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 167, "actor": "koko", "act": "eureka", "expr": "surprised" },
+      { "id": "a-2", "start": 167, "end": 520, "actor": "koko", "act": "point", "expr": "proud" },
+      { "id": "a-3", "start": 520, "end": 660, "actor": "koko", "act": "cheer", "expr": "happy" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 167, "move": "speaker-panic-jolt" },
+      { "id": "c-2", "start": 167, "end": 520, "move": "safe-mode-purge-orbit" },
+      { "id": "c-3", "start": 520, "end": 660, "move": "morning-victory-pullback" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 167, "cue": "speaker-panic-pulse" },
+      { "id": "s-2", "start": 167, "end": 520, "cue": "safe-mode-shield-purge" },
+      { "id": "s-3", "start": 520, "end": 660, "cue": "morning-relief-outro" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 166, "text": "Tech with Koko—Episode 3! Na-hack pati mic ko—paano patayin ang spyware nang mabilis?!" },
+      { "id": "cap-2", "start": 167, "end": 339, "text": "Step 1: Force shutdown! Step 2: Boot sa Safe Mode at burahin ang suspicious apps!" },
+      { "id": "cap-3", "start": 340, "end": 519, "text": "Mas safe: mag-full antivirus scan o clean OS reinstall—BOOM, tanggal ang hacker!" },
+      { "id": "cap-4", "start": 520, "end": 660, "text": "Iwasan ang cracked apps—safe na ang laptop ko! Hit the subscribe button!" }
+    ]
+  }
+}

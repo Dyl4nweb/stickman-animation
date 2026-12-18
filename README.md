@@ -39,7 +39,9 @@ Use `base: "youngman"` in `scene/cast.json`:
 - Add 1–2 supporting characters (e.g., Marco, Prof. Reyes) when the story calls for dialogue.
 
 ## VISUALS, SUBTITLES & AUDIO
-- Build **4 to 5 distinct realistic 3D film locations** (layered foreground/midground/background depth using `/styx/environment.mjs`).
+- Build **4 to 5 distinct realistic 3D film locations** using `/styx/environment.mjs` and `/styx/cinematic.mjs` (`putProp` for real Kenney/KayKit 3D GLB/GLTF furniture & props, `createPbrTextures()` for hardwood/concrete/asphalt/plaster/brick, `createSunShafts()`, and `cam.setDOF()` for shallow bokeh Depth of Field).
+- Use **RicksClips-style dynamic camera moves** via `createCameraDirector(camera, post)` (`heroPushIn` with handheld breathing, `snapZoom`, `whipPan`, `dollyZoom` Vertigo + Dutch tilt, and `orbit`).
+- Use **real physical acting & hand-anchored 3D props** (`walkAlong()` with `realWalk`/`realRun` stride-synced to ground distance, `act: 'coding'` / `'holdLaptop'` with `createHeldLaptop()`, and `act: 'holdPhone'` with `createHeldPhone()` via `equipProp()`).
 - Use **borderless bold outlined subtitles** (no background box/container) positioned at **`20%` from the top (`height * 0.20`)** so they stay clear of YouTube Shorts / TikTok / Reels top UI and character faces.
 - Validate with `npm run validate`, render `renders/final.mp4` with `npm run render`, and inspect `final.mp4.qa.json` (`ok: true`, `0` errors, `0` freezes) and `final.mp4.shots.jpg`.
 - Give me:
