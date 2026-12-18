@@ -1,0 +1,62 @@
+{
+  "lead": {
+    "id": "koko-student",
+    "base": "youngman",
+    "look": {
+      "hair": "#1b191e",
+      "hairStyle": "curly",
+      "hat": null,
+      "mustache": false,
+      "glasses": true,
+      "outfit": "vest",
+      "main": "#7a828e",
+      "second": "#7a828e",
+      "accent": "#222730",
+      "pants": "#1b1f26",
+      "shoe": "#181a20"
+    },
+    "shape": {
+      "w": 0.98
+    }
+  },
+  "marco": {
+    "id": "marco-classmate",
+    "base": "youngman",
+    "look": {
+      "hair": "#27272a",
+      "hairStyle": "part",
+      "hat": null,
+      "mustache": false,
+      "glasses": false,
+      "outfit": "vest",
+      "main": "#2563eb",
+      "second": "#dbeafe",
+      "accent": "#1d4ed8",
+      "pants": "#1e293b",
+      "shoe": "#0f172a"
+    },
+    "shape": {
+      "w": 1.0
+    }
+  },
+  "prof": {
+    "id": "prof-reyes",
+    "base": "youngman",
+    "look": {
+      "hair": "#64748b",
+      "hairStyle": "part",
+      "hat": null,
+      "mustache": true,
+      "glasses": true,
+      "outfit": "vest",
+      "main": "#334155",
+      "second": "#f1f5f9",
+      "accent": "#0f172a",
+      "pants": "#0f172a",
+      "shoe": "#090d16"
+    },
+    "shape": {
+      "w": 1.04
+    }
+  }
+}

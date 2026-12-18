@@ -1,0 +1,148 @@
+{
+  "title": "5-MINUTE NAP TRAP?! — Coding Deadline 3D Short Film",
+  "duration": 45,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "midnight-dorm" },
+      { "id": "golden-courtyard-dream" },
+      { "id": "morning-panic-dorm" },
+      { "id": "campus-street-sprint" },
+      { "id": "computer-lab-finale" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "marco" },
+      { "id": "prof" }
+    ],
+    "props": [
+      { "id": "dorm-desk-and-laptop" },
+      { "id": "coffee-mug-steam" },
+      { "id": "alarm-clock" },
+      { "id": "lab-workstation" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-midnight-dorm",
+      "start": 0,
+      "end": 285,
+      "shot": "shot-1-midnight-dorm",
+      "purpose": "Midnight dorm room: Koko finishes coding at 11:15 PM with steaming coffee and decides to take a 5-minute power nap"
+    },
+    {
+      "id": "scene-2-dream-courtyard",
+      "start": 285,
+      "end": 552,
+      "shot": "shot-2-dream-courtyard",
+      "purpose": "Golden-hour campus courtyard dream: Koko imagines being cheered by Marco as a coding legend"
+    },
+    {
+      "id": "scene-3-morning-panic",
+      "start": 552,
+      "end": 848,
+      "shot": "shot-3-morning-panic",
+      "purpose": "Harsh morning dorm wake-up: Alarm blares at 7:55 AM — only 5 minutes left before the 8 AM deadline"
+    },
+    {
+      "id": "scene-4-street-sprint",
+      "start": 848,
+      "end": 1136,
+      "shot": "shot-4-street-sprint",
+      "purpose": "Sunny campus street sprint: Koko dashes past a surprised Marco with laptop in hand"
+    },
+    {
+      "id": "scene-5-lab-finale",
+      "start": 1136,
+      "end": 1350,
+      "shot": "shot-5-lab-finale",
+      "purpose": "Bright computer lab finale: Koko submits at 7:59:58 AM, Prof. Reyes approves, and Koko delivers the subscribe CTA"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-midnight-dorm",
+      "start": 0,
+      "end": 285,
+      "environment": "midnight-dorm",
+      "characters": ["koko"],
+      "props": ["dorm-desk-and-laptop", "coffee-mug-steam"]
+    },
+    {
+      "id": "shot-2-dream-courtyard",
+      "start": 285,
+      "end": 552,
+      "environment": "golden-courtyard-dream",
+      "characters": ["koko", "marco"],
+      "props": []
+    },
+    {
+      "id": "shot-3-morning-panic",
+      "start": 552,
+      "end": 848,
+      "environment": "morning-panic-dorm",
+      "characters": ["koko"],
+      "props": ["dorm-desk-and-laptop", "alarm-clock"]
+    },
+    {
+      "id": "shot-4-street-sprint",
+      "start": 848,
+      "end": 1136,
+      "environment": "campus-street-sprint",
+      "characters": ["koko", "marco"],
+      "props": []
+    },
+    {
+      "id": "shot-5-lab-finale",
+      "start": 1136,
+      "end": 1350,
+      "environment": "computer-lab-finale",
+      "characters": ["koko", "marco", "prof"],
+      "props": ["lab-workstation"]
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 285, "actor": "koko", "act": "slump", "expr": "tired" },
+      { "id": "a-2", "start": 285, "end": 552, "actor": "koko", "act": "proud", "expr": "happy" },
+      { "id": "a-3", "start": 552, "end": 848, "actor": "koko", "act": "eureka", "expr": "surprised" },
+      { "id": "a-4", "start": 848, "end": 1136, "actor": "koko", "act": "walk", "expr": "worried" },
+      { "id": "a-5", "start": 1136, "end": 1350, "actor": "koko", "act": "cheer", "expr": "happy" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 285, "move": "dorm-push-in" },
+      { "id": "c-2", "start": 285, "end": 552, "move": "courtyard-dream-orbit" },
+      { "id": "c-3", "start": 552, "end": 848, "move": "alarm-panic-jolt" },
+      { "id": "c-4", "start": 848, "end": 1136, "move": "street-sprint-dolly" },
+      { "id": "c-5", "start": 1136, "end": 1350, "move": "lab-victory-pullback" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 285, "cue": "midnight-lofi-dorm" },
+      { "id": "s-2", "start": 285, "end": 552, "cue": "golden-dream-chimes" },
+      { "id": "s-3", "start": 552, "end": 848, "cue": "alarm-panic-siren" },
+      { "id": "s-4", "start": 848, "end": 1136, "cue": "sprint-dash-beat" },
+      { "id": "s-5", "start": 1136, "end": 1350, "cue": "submit-victory-fanfare" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 149, "text": "11:15 PM sa dorm: halos tapos na ang coding project ni Koko..." },
+      { "id": "cap-2", "start": 150, "end": 284, "text": "Koko: 'Pahinga muna ako... 5 minutes power nap lang, promise!'" },
+      { "id": "cap-3", "start": 285, "end": 428, "text": "Sa panaginip niya: instant coding legend na raw siya sa campus!" },
+      { "id": "cap-4", "start": 429, "end": 551, "text": "Marco: 'Grabe Koko! Idol ka talaga, walang puyat-puyat!'" },
+      { "id": "cap-5", "start": 552, "end": 690, "text": "BIGLANG... BEEP! BEEP! BEEP! Maliwanag na ang umaga?!" },
+      { "id": "cap-6", "start": 691, "end": 847, "text": "Koko: '7:55 AM NA?! 8:00 AM ANG DEADLINE KAY PROF. REYES!!'" },
+      { "id": "cap-7", "start": 848, "end": 975, "text": "Full-speed takbo si Koko sa campus street habang hawak ang laptop!" },
+      { "id": "cap-8", "start": 976, "end": 1135, "text": "Marco: 'Uy Koko! Bakit ka tumatakbo?!' — Koko: 'FIVE MINUTES POWER NAP!!'" },
+      { "id": "cap-9", "start": 1136, "end": 1289, "text": "7:59:58 AM sa computer lab: CLICK SUBMIT! BOOM — PASSED ON TIME!" },
+      { "id": "cap-10", "start": 1290, "end": 1350, "text": "Hit the subscribe button!" }
+    ]
+  }
+}

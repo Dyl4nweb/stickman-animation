@@ -1,0 +1,125 @@
+{
+  "title": "BAKIT KAILANGAN NG AIRPLANE MODE SA EROPLANO?! — Tech with Koko 3D Short",
+  "duration": 42,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "airport-departure-gate" },
+      { "id": "airplane-cabin-inflight" },
+      { "id": "airplane-cockpit-avionics" },
+      { "id": "golden-hour-airport-terminal" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "marco" }
+    ],
+    "props": [
+      { "id": "parked-jet-and-luggage" },
+      { "id": "cabin-seats-and-signal-waves" },
+      { "id": "cockpit-avionics-panel" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-airport-gate",
+      "start": 0,
+      "end": 322,
+      "shot": "shot-1-airport-gate",
+      "purpose": "Airport departure gate: Koko welcomes viewers to Tech with Koko while Marco worries texting on a plane causes a crash"
+    },
+    {
+      "id": "scene-2-airplane-cabin",
+      "start": 322,
+      "end": 672,
+      "shot": "shot-2-airplane-cabin",
+      "purpose": "Inside the airplane cabin: At cruising altitude, phones blast max-power signals searching for distant ground cell towers"
+    },
+    {
+      "id": "scene-3-cockpit-radio",
+      "start": 672,
+      "end": 965,
+      "shot": "shot-3-cockpit-radio",
+      "purpose": "Inside the airplane cockpit: Phone radio signals can cause annoying static buzz in the pilot's headset and drain battery fast"
+    },
+    {
+      "id": "scene-4-sunset-terminal",
+      "start": 965,
+      "end": 1260,
+      "shot": "shot-4-sunset-terminal",
+      "purpose": "Golden hour airport terminal finale: Marco switches on Airplane Mode and Koko delivers the subscribe CTA"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-airport-gate",
+      "start": 0,
+      "end": 322,
+      "environment": "airport-departure-gate",
+      "characters": ["koko", "marco"],
+      "props": ["parked-jet-and-luggage"]
+    },
+    {
+      "id": "shot-2-airplane-cabin",
+      "start": 322,
+      "end": 672,
+      "environment": "airplane-cabin-inflight",
+      "characters": ["koko", "marco"],
+      "props": ["cabin-seats-and-signal-waves"]
+    },
+    {
+      "id": "shot-3-cockpit-radio",
+      "start": 672,
+      "end": 965,
+      "environment": "airplane-cockpit-avionics",
+      "characters": ["koko"],
+      "props": ["cockpit-avionics-panel"]
+    },
+    {
+      "id": "shot-4-sunset-terminal",
+      "start": 965,
+      "end": 1260,
+      "environment": "golden-hour-airport-terminal",
+      "characters": ["koko", "marco"],
+      "props": ["parked-jet-and-luggage"]
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 322, "actor": "koko", "act": "wave", "expr": "happy" },
+      { "id": "a-2", "start": 322, "end": 672, "actor": "koko", "act": "point", "expr": "proud" },
+      { "id": "a-3", "start": 672, "end": 965, "actor": "koko", "act": "eureka", "expr": "surprised" },
+      { "id": "a-4", "start": 965, "end": 1260, "actor": "koko", "act": "cheer", "expr": "happy" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 322, "move": "airport-gate-dolly" },
+      { "id": "c-2", "start": 322, "end": 672, "move": "cabin-aisle-push" },
+      { "id": "c-3", "start": 672, "end": 965, "move": "cockpit-avionics-orbit" },
+      { "id": "c-4", "start": 965, "end": 1260, "move": "sunset-terminal-pullback" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 322, "cue": "airport-chime-intro" },
+      { "id": "s-2", "start": 322, "end": 672, "cue": "cabin-jet-hum-signals" },
+      { "id": "s-3", "start": 672, "end": 965, "cue": "cockpit-radio-static" },
+      { "id": "s-4", "start": 965, "end": 1260, "cue": "sunset-flight-outro" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 210, "text": "Hey guys! Welcome back sa Tech with Koko! Bakit nga ba kailangan ng Airplane Mode sa eroplano?!" },
+      { "id": "cap-2", "start": 211, "end": 321, "text": "Marco: 'Mag-ka-crash ba yung eroplano pag nakalimutan kong i-on?!'" },
+      { "id": "cap-3", "start": 322, "end": 515, "text": "Koko: 'Hindi naman mag-ka-crash agad—pero sa taas ng lipad, todo-lakas maghanap ng signal ang phone mo!'" },
+      { "id": "cap-4", "start": 516, "end": 671, "text": "Binobomba nito ng radio waves ang maraming cell towers sa baba sabay-sabay!" },
+      { "id": "cap-5", "start": 672, "end": 810, "text": "Pwedeng magdulot 'yan ng nakakairitang static buzz sa headset ng piloto..." },
+      { "id": "cap-6", "start": 811, "end": 964, "text": "...habang kausap niya ang control tower—at mauubos agad ang battery mo!" },
+      { "id": "cap-7", "start": 965, "end": 1085, "text": "Marco: 'Ahh! Kaya pala—save battery na, safe pa ang flight!'" },
+      { "id": "cap-8", "start": 1086, "end": 1260, "text": "Kaya next flight mo, Airplane Mode agad! Hit the subscribe button!" }
+    ]
+  }
+}

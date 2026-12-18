@@ -1,0 +1,124 @@
+{
+  "title": "BAKIT GUMAGANA ANG 'RESTART MO LANG'?! — Tech with Koko 3D Short",
+  "duration": 37,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "sunny-campus-boulevard" },
+      { "id": "cluttered-ram-chamber" },
+      { "id": "fresh-reboot-chamber" },
+      { "id": "golden-hour-cafe-plaza" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "marco" }
+    ],
+    "props": [
+      { "id": "ram-modules-and-stuck-cubes" },
+      { "id": "clean-emerald-ram" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-intro-hook",
+      "start": 0,
+      "end": 230,
+      "shot": "shot-1-intro-hook",
+      "purpose": "Sunny campus boulevard: Koko welcomes viewers to Tech with Koko while Marco panics over his frozen laptop"
+    },
+    {
+      "id": "scene-2-cluttered-ram",
+      "start": 230,
+      "end": 489,
+      "shot": "shot-2-cluttered-ram",
+      "purpose": "Inside the laptop RAM chamber: Stuck background processes and memory leaks pile up as flashing red blocks"
+    },
+    {
+      "id": "scene-3-clean-reboot",
+      "start": 489,
+      "end": 805,
+      "shot": "shot-3-clean-reboot",
+      "purpose": "Clean reboot chamber: Restarting wipes RAM back to zero, clears stuck apps, and restores smooth emerald flow"
+    },
+    {
+      "id": "scene-4-sunset-finale",
+      "start": 805,
+      "end": 1110,
+      "shot": "shot-4-sunset-finale",
+      "purpose": "Golden hour cafe plaza: Marco celebrates his fixed laptop while Koko delivers the subscribe CTA"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-intro-hook",
+      "start": 0,
+      "end": 230,
+      "environment": "sunny-campus-boulevard",
+      "characters": ["koko", "marco"],
+      "props": []
+    },
+    {
+      "id": "shot-2-cluttered-ram",
+      "start": 230,
+      "end": 489,
+      "environment": "cluttered-ram-chamber",
+      "characters": ["koko"],
+      "props": ["ram-modules-and-stuck-cubes"]
+    },
+    {
+      "id": "shot-3-clean-reboot",
+      "start": 489,
+      "end": 805,
+      "environment": "fresh-reboot-chamber",
+      "characters": ["koko"],
+      "props": ["clean-emerald-ram"]
+    },
+    {
+      "id": "shot-4-sunset-finale",
+      "start": 805,
+      "end": 1110,
+      "environment": "golden-hour-cafe-plaza",
+      "characters": ["koko", "marco"],
+      "props": []
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 230, "actor": "koko", "act": "wave", "expr": "happy" },
+      { "id": "a-2", "start": 230, "end": 489, "actor": "koko", "act": "point", "expr": "worried" },
+      { "id": "a-3", "start": 489, "end": 805, "actor": "koko", "act": "eureka", "expr": "proud" },
+      { "id": "a-4", "start": 805, "end": 1110, "actor": "koko", "act": "cheer", "expr": "happy" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 230, "move": "boulevard-welcome-dolly" },
+      { "id": "c-2", "start": 230, "end": 489, "move": "ram-chaos-push" },
+      { "id": "c-3", "start": 489, "end": 805, "move": "reboot-clean-orbit" },
+      { "id": "c-4", "start": 805, "end": 1110, "move": "sunset-cafe-pullback" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 230, "cue": "tech-with-koko-intro" },
+      { "id": "s-2", "start": 230, "end": 489, "cue": "ram-overload-buzz" },
+      { "id": "s-3", "start": 489, "end": 805, "cue": "reboot-chime-refresh" },
+      { "id": "s-4", "start": 805, "end": 1110, "cue": "sunset-comedy-outro" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 82, "text": "Hey guys! Welcome back sa Tech with Koko!" },
+      { "id": "cap-2", "start": 83, "end": 229, "text": "Bakit nga ba parang magic ang 'Restart mo lang' pag nag-hang ang laptop?!" },
+      { "id": "cap-3", "start": 230, "end": 375, "text": "Habang ginagamit mo ang device mo, naiipon sa RAM ang mga stuck processes..." },
+      { "id": "cap-4", "start": 376, "end": 488, "text": "...at memory leaks—parang desk na sobrang gulo kaya bumabagal!" },
+      { "id": "cap-5", "start": 489, "end": 641, "text": "Pag nag-Restart ka, nire-reset nito ang RAM at sinasara lahat ng stuck apps!" },
+      { "id": "cap-6", "start": 642, "end": 804, "text": "Back to zero—malinis, mabilis, at fresh start agad ang system!" },
+      { "id": "cap-7", "start": 805, "end": 926, "text": "Marco: 'Whoa! Gumana nga laptop ko—akala ko bibili na ko ng bago!'" },
+      { "id": "cap-8", "start": 927, "end": 1110, "text": "Kaya next time mag-hang, restart muna bago panic! Hit the subscribe button!" }
+    ]
+  }
+}

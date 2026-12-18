@@ -1,0 +1,146 @@
+{
+  "title": "PAANO GUMAGANA ANG CLOUD? — 3D Animated Short Film",
+  "duration": 42,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "sunny-park-boulevard" },
+      { "id": "giant-data-center-hall" },
+      { "id": "coastal-fiber-highway" },
+      { "id": "redundant-backup-vault" },
+      { "id": "golden-hour-cafe-plaza" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "marco" }
+    ],
+    "props": [
+      { "id": "server-rack-rows" },
+      { "id": "undersea-fiber-cables" },
+      { "id": "triple-backup-nodes" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-park-myth",
+      "start": 0,
+      "end": 242,
+      "shot": "shot-1-park-myth",
+      "purpose": "Sunny park boulevard: Marco points at the sky worrying rain will soak his Cloud photos; Koko laughs and debunks the myth"
+    },
+    {
+      "id": "scene-2-data-center",
+      "start": 242,
+      "end": 541,
+      "shot": "shot-2-data-center",
+      "purpose": "Giant data center warehouse: Rows of towering server racks with glowing LEDs reveal what the Cloud really is on Earth"
+    },
+    {
+      "id": "scene-3-fiber-transit",
+      "start": 541,
+      "end": 769,
+      "shot": "shot-3-fiber-transit",
+      "purpose": "Coastal fiber-optic highway: Uploaded photos travel as light pulses through cell towers and undersea fiber cables"
+    },
+    {
+      "id": "scene-4-backup-vault",
+      "start": 769,
+      "end": 1031,
+      "shot": "shot-4-backup-vault",
+      "purpose": "Redundant backup vault: Files are replicated across 3 synced servers so even if one fails or your phone breaks, your data is safe"
+    },
+    {
+      "id": "scene-5-sunset-cafe",
+      "start": 1031,
+      "end": 1260,
+      "shot": "shot-5-sunset-cafe",
+      "purpose": "Golden hour cafe plaza: Marco celebrates his safe photos while Koko delivers the subscribe CTA"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-park-myth",
+      "start": 0,
+      "end": 242,
+      "environment": "sunny-park-boulevard",
+      "characters": ["koko", "marco"],
+      "props": []
+    },
+    {
+      "id": "shot-2-data-center",
+      "start": 242,
+      "end": 541,
+      "environment": "giant-data-center-hall",
+      "characters": ["koko", "marco"],
+      "props": ["server-rack-rows"]
+    },
+    {
+      "id": "shot-3-fiber-transit",
+      "start": 541,
+      "end": 769,
+      "environment": "coastal-fiber-highway",
+      "characters": ["koko"],
+      "props": ["undersea-fiber-cables"]
+    },
+    {
+      "id": "shot-4-backup-vault",
+      "start": 769,
+      "end": 1031,
+      "environment": "redundant-backup-vault",
+      "characters": ["koko", "marco"],
+      "props": ["triple-backup-nodes"]
+    },
+    {
+      "id": "shot-5-sunset-cafe",
+      "start": 1031,
+      "end": 1260,
+      "environment": "golden-hour-cafe-plaza",
+      "characters": ["koko", "marco"],
+      "props": []
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 242, "actor": "koko", "act": "walk", "expr": "happy" },
+      { "id": "a-2", "start": 242, "end": 541, "actor": "koko", "act": "present", "expr": "proud" },
+      { "id": "a-3", "start": 541, "end": 769, "actor": "koko", "act": "point", "expr": "proud" },
+      { "id": "a-4", "start": 769, "end": 1031, "actor": "koko", "act": "eureka", "expr": "happy" },
+      { "id": "a-5", "start": 1031, "end": 1260, "actor": "koko", "act": "cheer", "expr": "happy" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 242, "move": "park-boulevard-dolly" },
+      { "id": "c-2", "start": 242, "end": 541, "move": "data-center-aisle-push" },
+      { "id": "c-3", "start": 541, "end": 769, "move": "coastal-fiber-pan" },
+      { "id": "c-4", "start": 769, "end": 1031, "move": "vault-sync-orbit" },
+      { "id": "c-5", "start": 1031, "end": 1260, "move": "sunset-cafe-pullback" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 242, "cue": "sunny-park-intro" },
+      { "id": "s-2", "start": 242, "end": 541, "cue": "data-center-server-hum" },
+      { "id": "s-3", "start": 541, "end": 769, "cue": "fiber-light-whoosh" },
+      { "id": "s-4", "start": 769, "end": 1031, "cue": "backup-sync-chimes" },
+      { "id": "s-5", "start": 1031, "end": 1260, "cue": "sunset-victory-outro" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 119, "text": "Marco: 'Koko! Pag umulan ba, mababasa yung photos ko sa Cloud?!'" },
+      { "id": "cap-2", "start": 120, "end": 241, "text": "Koko: 'Haha! Wala sa ulap ang Cloud—nasa lupa yan!'" },
+      { "id": "cap-3", "start": 242, "end": 399, "text": "Ang Cloud ay higanteng Data Centers na puno ng libo-libong servers!" },
+      { "id": "cap-4", "start": 400, "end": 540, "text": "24/7 umaandar ang mga supercomputers na 'to sa iba't ibang bansa!" },
+      { "id": "cap-5", "start": 541, "end": 654, "text": "Pag nag-upload ka ng file, bumabiyahe yan sa cell towers..." },
+      { "id": "cap-6", "start": 655, "end": 768, "text": "...at sa undersea fiber-optic cables sa bilis ng liwanag!" },
+      { "id": "cap-7", "start": 769, "end": 878, "text": "Tapos naka-backup pa ang files mo sa maraming servers sabay-sabay!" },
+      { "id": "cap-8", "start": 879, "end": 1030, "text": "Kaya kahit masira o mawala ang phone mo—100% safe pa rin ang files mo!" },
+      { "id": "cap-9", "start": 1031, "end": 1130, "text": "Marco: 'Whoa! Akala ko talaga nasa langit yung selfie ko!'" },
+      { "id": "cap-10", "start": 1131, "end": 1260, "text": "Ngayon gets mo na ang Cloud! Hit the subscribe button!" }
+    ]
+  }
+}

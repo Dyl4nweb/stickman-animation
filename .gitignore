@@ -1,0 +1,8 @@
+node_modules/
+.frame-cache/
+*.mp4
+*.wav
+*.qa.json
+*.shots.jpg
+.DS_Store
+Thumbs.db

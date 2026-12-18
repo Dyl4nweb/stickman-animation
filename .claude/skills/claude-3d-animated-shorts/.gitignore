@@ -1,0 +1,16 @@
+node_modules/
+# New directories inside the engine are local unless they belong to its shared code.
+/engine/*/
+!/engine/assets/
+!/engine/film/
+!/engine/production/
+!/engine/styx/
+/engine/styx/local/
+engine/assets/rigs/*.glb
+engine/assets/horse/*.glb
+engine/film/*.ttf
+engine/film/*.otf
+*.mp3
+*.wav
+.DS_Store
+engine/assets/props/polyhaven/

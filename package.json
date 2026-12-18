@@ -1,0 +1,11 @@
+{
+  "name": "stickman-video-creator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-contained 3D Stickman Animated Shorts Creator (9:16, Three.js + Styx + GPU WebGL renderer)",
+  "scripts": {
+    "new-episode": "node .claude/skills/claude-3d-animated-shorts/engine/production/new-episode.cjs",
+    "validate": "node .claude/skills/claude-3d-animated-shorts/engine/production/render-production.cjs --validate",
+    "render": "node .claude/skills/claude-3d-animated-shorts/engine/production/render-production.cjs"
+  }
+}

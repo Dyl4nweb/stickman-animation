@@ -1,0 +1,146 @@
+{
+  "title": "PAANO GUMAGANA ANG GPS? — 3D Animated Short Film",
+  "duration": 48,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "page": "index.html",
+  "profile": "balanced",
+  "mode": "comedy",
+  "narration": {
+    "required": false
+  },
+  "assets": {
+    "environments": [
+      { "id": "realistic-city-street-day" },
+      { "id": "outer-space-earth-orbit" },
+      { "id": "modern-tech-lab" },
+      { "id": "campus-plaza-trilateration" },
+      { "id": "realistic-city-street-sunset" }
+    ],
+    "characters": [
+      { "id": "koko" },
+      { "id": "marco" }
+    ],
+    "props": [
+      { "id": "earth-and-satellites" },
+      { "id": "atomic-clock-console" },
+      { "id": "trilateration-rings" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "scene-1-street-hook",
+      "start": 0,
+      "end": 280,
+      "shot": "shot-1-street-hook",
+      "purpose": "Sunny city street: Marco is lost checking his phone while Koko explains how GPS works even without mobile data"
+    },
+    {
+      "id": "scene-2-space-orbit",
+      "start": 280,
+      "end": 600,
+      "shot": "shot-2-space-orbit",
+      "purpose": "Outer space Earth orbit: 24+ GPS satellites orbiting 20,000 km above Earth constantly broadcasting radio signals"
+    },
+    {
+      "id": "scene-3-atomic-timing",
+      "start": 600,
+      "end": 885,
+      "shot": "shot-3-atomic-timing",
+      "purpose": "Modern tech lab: Atomic clocks timestamp each signal and your phone measures travel time to calculate distance"
+    },
+    {
+      "id": "scene-4-trilateration",
+      "start": 885,
+      "end": 1164,
+      "shot": "shot-4-trilateration",
+      "purpose": "Campus plaza trilateration: Three glowing distance circles intersect at one exact GPS pin where Koko and Marco stand"
+    },
+    {
+      "id": "scene-5-sunset-finale",
+      "start": 1164,
+      "end": 1440,
+      "shot": "shot-5-sunset-finale",
+      "purpose": "Golden hour city street finale: Marco finds his destination and Koko delivers the subscribe CTA"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1-street-hook",
+      "start": 0,
+      "end": 280,
+      "environment": "realistic-city-street-day",
+      "characters": ["koko", "marco"],
+      "props": []
+    },
+    {
+      "id": "shot-2-space-orbit",
+      "start": 280,
+      "end": 600,
+      "environment": "outer-space-earth-orbit",
+      "characters": ["koko"],
+      "props": ["earth-and-satellites"]
+    },
+    {
+      "id": "shot-3-atomic-timing",
+      "start": 600,
+      "end": 885,
+      "environment": "modern-tech-lab",
+      "characters": ["koko"],
+      "props": ["atomic-clock-console"]
+    },
+    {
+      "id": "shot-4-trilateration",
+      "start": 885,
+      "end": 1164,
+      "environment": "campus-plaza-trilateration",
+      "characters": ["koko", "marco"],
+      "props": ["trilateration-rings"]
+    },
+    {
+      "id": "shot-5-sunset-finale",
+      "start": 1164,
+      "end": 1440,
+      "environment": "realistic-city-street-sunset",
+      "characters": ["koko", "marco"],
+      "props": []
+    }
+  ],
+  "tracks": {
+    "animation": [
+      { "id": "a-1", "start": 0, "end": 280, "actor": "koko", "act": "walk", "expr": "happy" },
+      { "id": "a-2", "start": 280, "end": 600, "actor": "koko", "act": "present", "expr": "proud" },
+      { "id": "a-3", "start": 600, "end": 885, "actor": "koko", "act": "eureka", "expr": "surprised" },
+      { "id": "a-4", "start": 885, "end": 1164, "actor": "koko", "act": "point", "expr": "proud" },
+      { "id": "a-5", "start": 1164, "end": 1440, "actor": "koko", "act": "cheer", "expr": "happy" }
+    ],
+    "camera": [
+      { "id": "c-1", "start": 0, "end": 280, "move": "street-tracking-dolly" },
+      { "id": "c-2", "start": 280, "end": 600, "move": "space-orbit-pan" },
+      { "id": "c-3", "start": 600, "end": 885, "move": "lab-push-in" },
+      { "id": "c-4", "start": 885, "end": 1164, "move": "plaza-trilateration-orbit" },
+      { "id": "c-5", "start": 1164, "end": 1440, "move": "sunset-hero-pullback" }
+    ],
+    "vfx": [],
+    "audio": [
+      { "id": "s-1", "start": 0, "end": 280, "cue": "sunny-street-intro" },
+      { "id": "s-2", "start": 280, "end": 600, "cue": "space-satellite-pings" },
+      { "id": "s-3", "start": 600, "end": 885, "cue": "atomic-clock-ticks" },
+      { "id": "s-4", "start": 885, "end": 1164, "cue": "trilateration-lock-ding" },
+      { "id": "s-5", "start": 1164, "end": 1440, "cue": "sunset-victory-outro" }
+    ],
+    "captions": [
+      { "id": "cap-1", "start": 0, "end": 142, "text": "Naliligaw si Marco! Pero paano ba alam ng phone mo kung nasaan ka?" },
+      { "id": "cap-2", "start": 143, "end": 279, "text": "Koko: 'Hindi magic yan—GPS satellites sa kalawakan ang gumagawa niyan!'" },
+      { "id": "cap-3", "start": 280, "end": 468, "text": "May 24+ GPS satellites na umiikot 20,000 km sa ibabaw ng Earth!" },
+      { "id": "cap-4", "start": 469, "end": 599, "text": "Walang tigil silang nagse-send ng radio signals pababa sa phone mo!" },
+      { "id": "cap-5", "start": 600, "end": 713, "text": "Bawat satellite may super-accurate na Atomic Clock sa loob!" },
+      { "id": "cap-6", "start": 714, "end": 884, "text": "Sinusukat ng phone mo kung gaano katagal dumating ang signal—para makuha ang distansya!" },
+      { "id": "cap-7", "start": 885, "end": 1012, "text": "Pag 3 o 4 na satellites ang nag-lock: TRILATERATION!" },
+      { "id": "cap-8", "start": 1013, "end": 1163, "text": "Kung saan nag-intersect ang tatlong bilog—BOOM! Eksaktong location mo!" },
+      { "id": "cap-9", "start": 1164, "end": 1287, "text": "Marco: 'Astig! Nahanap ko na yung milk tea shop kahit walang data!'" },
+      { "id": "cap-10", "start": 1288, "end": 1440, "text": "Ngayon alam mo na kung paano gumagana ang GPS! Hit the subscribe button!" }
+    ]
+  }
+}
